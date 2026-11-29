@@ -1,0 +1,38 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python dependencies and cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# JavaScript dependencies
+node_modules/
+
+# Build artifacts
+build/
+dist/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Large video recordings
+*.mov
+*.mp4
+dataset/
