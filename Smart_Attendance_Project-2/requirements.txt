@@ -1,0 +1,18 @@
+## Core CV
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+## Face detection + recognition (RetinaFace + ArcFace)
+insightface>=0.7.3
+onnxruntime>=1.16.0           # CPU. For GPU, install onnxruntime-gpu instead.
+
+## Object detection (phone)
+ultralytics>=8.1.0             # YOLOv8/YOLO11
+
+## Reporting / data
+pandas>=2.0.0
+openpyxl>=3.1.0                # for .xlsx export
+
+## Utilities
+tqdm>=4.66.0
